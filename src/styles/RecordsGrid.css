@@ -1,0 +1,102 @@
+/* Records grid styling */
+
+.records-grid-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.records-grid-header {
+  padding: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.records-grid-header h2 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a202c;
+}
+
+.record-count {
+  margin: 0;
+  font-size: 13px;
+  color: #718096;
+}
+
+.records-grid-wrapper {
+  overflow-x: auto;
+}
+
+.records-grid-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #718096;
+  background: white;
+  border-radius: 8px;
+}
+
+/* AG Grid theme customizations */
+.ag-theme-quartz {
+  --ag-header-background-color: #f7fafc;
+  --ag-header-foreground-color: #2d3748;
+  --ag-foreground-color: #2d3748;
+  --ag-background-color: #ffffff;
+  --ag-odd-row-background-color: #ffffff;
+  --ag-border-color: #e2e8f0;
+  --ag-selected-row-background-color: #edf2f7;
+  --ag-row-hover-color: #f7fafc;
+}
+
+/* Status badge styling */
+.status-active {
+  color: #22863a;
+  background: #f0fff4;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-inactive {
+  color: #6f42c1;
+  background: #f3e5f5;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-pending {
+  color: #d97706;
+  background: #fffbeb;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-resolved {
+  color: #1e40af;
+  background: #eff6ff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .records-grid-header {
+    padding: 16px;
+  }
+
+  .records-grid-header h2 {
+    font-size: 16px;
+  }
+
+  .ag-theme-quartz {
+    --ag-font-size: 12px;
+  }
+}

@@ -1,0 +1,66 @@
+/* Row actions styling */
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.action-button {
+  padding: 4px 8px;
+  font-size: 12px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.action-edit {
+  background: #edf2f7;
+  color: #2d5282;
+}
+
+.action-edit:hover {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.action-delete {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.action-delete:hover {
+  background: #fc8181;
+  color: #742a2a;
+}
+
+.action-assign {
+  background: #e6fffa;
+  color: #234e52;
+}
+
+.action-assign:hover {
+  background: #81e6d9;
+  color: #234e52;
+}
+
+.action-button:active {
+  opacity: 0.8;
+}
+
+.no-actions {
+  font-size: 11px;
+  color: #a0aec0;
+  font-style: italic;
+}
+
+/* Responsive: collapse to single line on smaller screens */
+@media (max-width: 768px) {
+  .row-actions {
+    min-width: 150px;
+  }
+}
